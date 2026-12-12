@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mirko%20Mento&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20and%20Mobile%20App%20Developer%20-%20ITS%20Student&descAlignY=55&descSize=18)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Web+%26+Mobile+App+Developer+(in+training);React+%2F+React+Native+%2F+Node.js+%2F+Flutter;ITS+Academy+ICT+Piemonte+%E2%80%94+Turin,+Italy;Building+real+projects%2C+one+commit+at+a+time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Web+%26+Mobile+App+Developer+(in+training);ITS+Academy+ICT+Piemonte+%E2%80%94+Turin,+Italy;Building+real+projects%2C+one+commit+at+a+time" alt="Typing SVG" />
 
 [![Location](https://img.shields.io/badge/📍-Turin,_Italy-6D28D9?style=for-the-badge)](https://mirkomento.altervista.org)
 [![Blog](https://img.shields.io/badge/Blog-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirkomento.altervista.org)
@@ -51,7 +51,6 @@ I focus on shipping real, working software — React/React Native apps, UI/UX in
 ![Vite](https://skillicons.dev/icons?i=vite)
 ![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
 ![Tailwind](https://skillicons.dev/icons?i=tailwind)
-
 
 **Backend & Database**
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
