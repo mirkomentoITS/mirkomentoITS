@@ -46,7 +46,6 @@ I focus on shipping real, working software — React/React Native apps, UI/UX in
 
 **Frontend & Mobile**
 ![React](https://skillicons.dev/icons?i=react)
-![React Native](https://skillicons.dev/icons?i=react)
 ![Flutter](https://skillicons.dev/icons?i=flutter)
 ![Vite](https://skillicons.dev/icons?i=vite)
 ![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
