@@ -147,8 +147,7 @@ Low/high-fidelity wireframes and mockups for a rope-access and work-at-height tr
 
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mentomirko7@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirko-mento/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirkomentoITS)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirkomento.altervista.org)
+[![Blog](https://img.shields.io/badge/Blog-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirkomento.altervista.org)
 
 </div>
 
