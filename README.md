@@ -5,10 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Web+%26+Mobile+App+Developer+(in+training);React+%2F+React+Native+%2F+Node.js+%2F+Flutter;ITS+Academy+ICT+Piemonte+%E2%80%94+Turin,+Italy;Building+real+projects%2C+one+commit+at+a+time" alt="Typing SVG" />
 
 [![Location](https://img.shields.io/badge/📍-Turin,_Italy-6D28D9?style=for-the-badge)](https://mirkomento.altervista.org)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirkomento.altervista.org)
+[![Blog](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mirkomento.altervista.org)
 [![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mentomirko7@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirko-mento/)
-[![GitHub](https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirkomentoITS)
 
 ![Followers](https://img.shields.io/github/followers/mirkomentoITS?style=for-the-badge&color=8B5CF6&labelColor=1a1a2e)
 ![Stars](https://img.shields.io/github/stars/mirkomentoITS?style=for-the-badge&color=8B5CF6&labelColor=1a1a2e)
